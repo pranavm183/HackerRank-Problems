@@ -11,7 +11,7 @@
 └────┴───────────────┴─────┴──────────────┴───────────────────────────┘
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS03/problems/GSQ55
-// Solved on: 2026-12-01T14:13:20.508Z
+// Solved on: 2026-12-02T13:42:11.329Z
 
 /* Write a query which does the following
 - Update the age to 52 for the customer with customer id 3.
