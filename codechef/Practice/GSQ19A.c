@@ -1,0 +1,13 @@
+// Problem: GSQ19A
+// Platform: codechef
+// Language: select * from Flights
+where passenger_name BETWEEN 'A' AND 'D';
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/sql/SQ00LS04/problems/GSQ19A
+// Solved on: 2026-12-06T09:22:52.653Z
+
+/* Write a query to do the following
+- Output all entries from the table
+- Where passenger_name between 'A' and 'D' */
+select * from Flights
+where passenger_name BETWEEN 'A' AND 'D';
