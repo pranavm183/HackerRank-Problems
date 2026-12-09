@@ -1,0 +1,8 @@
+// Problem: LEARNJSP06
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/javascript/LEARNJS01/problems/LEARNJSP06
+// Solved on: 2026-12-09T18:24:01.260Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
