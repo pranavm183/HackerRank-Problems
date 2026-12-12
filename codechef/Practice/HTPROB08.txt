@@ -1,0 +1,8 @@
+// Problem: HTPROB08
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/html/HTMLBASIC/problems/HTPROB08
+// Solved on: 2026-12-12T15:45:15.522Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
