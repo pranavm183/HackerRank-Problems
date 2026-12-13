@@ -1,0 +1,8 @@
+// Problem: PYTH06
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/python/LTCPY01/problems/PYTH06
+// Solved on: 2026-12-13T15:43:37.697Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
