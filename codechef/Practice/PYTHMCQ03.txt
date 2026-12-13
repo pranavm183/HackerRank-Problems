@@ -1,0 +1,9 @@
+// Problem: PYTHMCQ03
+// Platform: codechef
+// Language: Hello
+World
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/python/LTCPY02/problems/PYTHMCQ03
+// Solved on: 2026-12-13T16:44:43.091Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
