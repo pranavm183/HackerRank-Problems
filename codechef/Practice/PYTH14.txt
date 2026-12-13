@@ -1,0 +1,8 @@
+// Problem: PYTH14
+// Platform: codechef
+// Language: print("Add", 2, "and", 3, "to get ", 5)
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/python/LTCPY03/problems/PYTH14
+// Solved on: 2026-12-13T17:00:23.069Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
