@@ -3,6 +3,6 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/python/LTCPY01/problems/PYTH05
-// Solved on: 2026-12-13T15:43:17.455Z
+// Solved on: 2026-12-13T15:43:26.899Z
 
-# cook your dish here
+// source not captured automatically - copy it from the editor and use Manual Push
