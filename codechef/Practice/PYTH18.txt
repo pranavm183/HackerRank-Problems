@@ -1,0 +1,9 @@
+// Problem: PYTH18
+// Platform: codechef
+// Language: print(12)
+print(11)
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/python/LTCPY03/problems/PYTH18
+// Solved on: 2026-12-13T17:00:42.248Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
