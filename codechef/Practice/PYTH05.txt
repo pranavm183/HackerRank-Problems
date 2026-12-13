@@ -1,0 +1,8 @@
+// Problem: PYTH05
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/python/LTCPY01/problems/PYTH05
+// Solved on: 2026-12-13T15:43:17.455Z
+
+# cook your dish here
