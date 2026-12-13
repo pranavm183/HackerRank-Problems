@@ -1,0 +1,8 @@
+// Problem: PYTHMCQ04
+// Platform: codechef
+// Language: print("We need to understand", "how to print multiple output in a single line")
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/python/LTCPY02/problems/PYTHMCQ04
+// Solved on: 2026-12-13T16:45:52.740Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
