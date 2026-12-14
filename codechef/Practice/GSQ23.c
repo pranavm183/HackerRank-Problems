@@ -5,7 +5,7 @@ where origin = 'Mumbai'
 and passenger_id BETWEEN 10001 AND 10007;
 // Verdict: Accepted
 // URL: https://www.codechef.com/learn/course/sql/SQ00LS05/problems/GSQ23
-// Solved on: 2026-12-08T10:22:03.889Z
+// Solved on: 2026-12-14T15:32:40.081Z
 
 /* write a query below that returns the rows which meet the following conditions
 - Gender - Female
@@ -13,4 +13,4 @@ and passenger_id BETWEEN 10001 AND 10007;
 
 select * from Flights
 where Gender='Female'
-AND Destination='Cairo';
+AND Destination='Cairo'
