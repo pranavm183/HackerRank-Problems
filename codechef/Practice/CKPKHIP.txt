@@ -1,0 +1,8 @@
+// Problem: CKPKHIP
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/skill-test/CKPKHIP
+// Solved on: 2026-12-14T16:56:31.012Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
