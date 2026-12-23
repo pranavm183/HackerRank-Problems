@@ -4,9 +4,8 @@
 var doubleQuotedString = "JavaScript is fun!";
 var backticksString = `You can use backticks too!`;
 // Verdict: Accepted
-// URL: https://www.codechef.com/learn/course/javascript/LEARNJS07/problems/LEARNJSP36?tab=statement
-// Solved on: 2026-12-22T12:33:35.733Z
+// URL: https://www.codechef.com/learn/course/javascript/LEARNJS07/problems/LEARNJSP36
+// Solved on: 2026-12-23T17:47:19.001Z
 
-// your code goes here
 var fruit="Apple";
 console.log(fruit);
