@@ -5,10 +5,9 @@ var str2 = "World";
 var result = str1 + " " + str2;
 console.log(result); // Output: Hello World
 // Verdict: Accepted
-// URL: https://www.codechef.com/learn/course/javascript/LEARNJS07/problems/LEARNJSP38?tab=statement
-// Solved on: 2026-12-22T16:35:41.148Z
+// URL: https://www.codechef.com/learn/course/javascript/LEARNJS07/problems/LEARNJSP38?tab=solution
+// Solved on: 2026-12-25T12:01:48.097Z
 
-var x = 10;
-var y = 12;
-var result=x*100+y;
-console.log(result);
+let x=10;
+let y=12;
+console.log(x+""+y);
